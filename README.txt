@@ -1,0 +1,3 @@
+Open index.html after extracting the entire ZIP. Deploy the extracted contents to a static HTTPS host, then add the public URL to LinkedIn Featured. Confirm permission for collegiate media before public deployment. Public website media can be copied despite download-control and drag deterrents. No private résumé PDF included; technical copy is based on the supplied résumé. Four seasons means 2023–24 through 2026–27, not four completed years.
+
+All website materials are for professional viewing only. Reuse requires prior written permission from Bhawana Khatri, Clarkson University and Clarkson CCTV, plus other applicable rights holders. Confirm authorization before public deployment.
